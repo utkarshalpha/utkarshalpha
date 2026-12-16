@@ -1,14 +1,14 @@
 <div align="center">
 
-# Utkarsh Tiwari
+<img width="100%" alt="Utkarsh Tiwari — AI, engineering and product" src="https://capsule-render.vercel.app/api?type=waving&color=0:D97757,100:252321&height=190&section=header&text=Utkarsh%20Tiwari&fontSize=48&fontColor=FFFFFF&animation=fadeIn&desc=AI%20%2F%20Engineering%20%2F%20Product&descAlignY=68"/>
 
-### Building AI products, Java backends, and secure cloud delivery workflows
+<img alt="Building AI products and reliable systems" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=3000&pause=1000&color=D97757&center=true&vCenter=true&width=600&lines=Building+AI+products;Engineering+reliable+backends;Turning+problems+into+products"/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-C6FF3D?style=for-the-badge&logo=readdotcv&logoColor=black)](https://utkarshalpha.github.io)
+[![Portfolio](https://img.shields.io/badge/Portfolio-D97757?style=for-the-badge&logo=readdotcv&logoColor=black)](https://utkarshalpha.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/utkaxh/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:utkarsh7854@gmail.com)
 [![GitHub followers](https://img.shields.io/github/followers/utkarshalpha?style=for-the-badge&logo=github&label=Follow)](https://github.com/utkarshalpha)
-![Profile views](https://komarev.com/ghpvc/?username=utkarshalpha&style=for-the-badge&color=blueviolet&label=Profile+views)
+![Profile views](https://komarev.com/ghpvc/?username=utkarshalpha&style=for-the-badge&color=D97757&label=Profile+views)
 
 </div>
 
@@ -21,7 +21,18 @@ I am a B.Tech Computer Science and Engineering student specializing in Data Scie
 - 🌱 Contributing to open source across the Python and JavaScript tooling ecosystems
 - 📫 Open to product and AI engineering opportunities
 
-## Selected work
+## 01 / Engineering activity
+
+<div align="center">
+
+<img width="49%" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=utkarshalpha&show_icons=true&theme=dark&title_color=D97757&icon_color=D97757&hide_border=true"/>
+<img width="49%" alt="Contribution streak" src="https://streak-stats.demolab.com?user=utkarshalpha&theme=dark&hide_border=true&ring=D97757&fire=D97757&currStreakLabel=D97757"/>
+
+<img width="100%" alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=utkarshalpha&bg_color=171717&color=E8DED4&line=D97757&point=F2C4A8&hide_border=true"/>
+
+</div>
+
+## 02 / Selected work
 
 | Project | What it demonstrates | Evidence |
 |---|---|---|
@@ -33,7 +44,7 @@ I am a B.Tech Computer Science and Engineering student specializing in Data Scie
 | [AWS Remote Device Control (CDC)](https://github.com/utkarshalpha/ec2-remote-adb-scrcpy) | A standalone Windows desktop executable for controlling and diagnosing remote Android devices through secure EC2/SSH tunnels | Python · PySide6 · AWS EC2 · ADB/scrcpy · automated tests · Windows `.exe` distribution |
 | [Multi-Agent Research Pipeline](https://github.com/utkarshalpha/multi-agent-research-pipeline) | Turns a research question into a structured, cited report using LangGraph agents, FastAPI, Claude, Tavily, arXiv, Qdrant, and deterministic offline mocks | CI · Docker · tests · evaluation fixtures · zero-key demo mode |
 
-## Skills & tools
+## 03 / Skills & tools
 
 **Product & delivery**
 
@@ -104,7 +115,7 @@ Gitleaks secret scanning; Semgrep SAST; OWASP Dependency-Check SCA; Trivy contai
 
 </div>
 
-## How I build
+## 04 / How I build
 
 ```text
 User and stakeholder signals
@@ -122,6 +133,16 @@ Explainable product outcomes
 
 I start with the user problem, define the expected behavior, and test it before delivery. I document design decisions and keep test results, security reports, and deployment evidence alongside the code.
 
-## Connect
+## 05 / Journey
+
+| Stage | Focus |
+|---|---|
+| 2023–2027 | B.Tech CSE (Data Science), Bennett University |
+| Project portfolio | Applied AI, backend systems, cloud delivery and product discovery |
+| Current direction | Building useful AI products and reliable engineering systems |
+
+> Start with the problem. Build with evidence. Ship with confidence.
+
+## 06 / Connect
 
 [Portfolio](https://utkarshalpha.github.io) · [LinkedIn](https://www.linkedin.com/in/utkaxh/) · [Email](mailto:utkarsh7854@gmail.com) · [GitHub](https://github.com/utkarshalpha)
